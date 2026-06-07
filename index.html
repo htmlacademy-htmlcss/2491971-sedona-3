@@ -3,10 +3,135 @@
   <head>
     <meta charset="utf-8">
     <title>HTML Academy: Седона</title>
+    <link rel="stylesheet" href="catalog.html">
   </head>
   <body>
-
-    <p>Репозиторий создан для обучения на профессиональном онлайн‑курсе «<a href="https://htmlacademy.ru/intensive/htmlcss">HTML и CSS. Профессиональная вёрстка сайтов</a>».</p>
-
+    <header class="page-header">
+      <a class="logo-link" href="#">
+        <img class="logo" src="images/header/logo.svg" width="140" height="70" alt="Логотип города Седона">
+      </a>
+      <nav class="navigation">
+        <ul class="navigation-list">
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">Главная</a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">О Седоне</a>
+          </li>
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">Гостиницы</a>
+          </li>
+        </ul>
+        <ul class="navigation-list navigation-user">
+          <li class="navigation-item">
+            <a class="navigation-link" href="#">
+              <span class="visually-hidden">Поиск по сайту</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+            <a class="user-link" href="">
+              <a class="navigation-link" href="#">
+                <span class="visually-hidden">Избранное</span>
+                <span class="favorite">12</span>
+            </a>
+          </li>
+          <li class="navigation-item">
+              <a class="navigation-link" href="#">Хочу сюда!</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main-index">
+      <section class="welcome">
+        <h1 class="visualli-hidden">Приглашение посетить Седону</h1>
+        <img class="welcome-image" src="images/index/welcome.svg" width="458" height="352" alt="Приветственная надпись Welcome to the gorgeous Sedona 'Because the Grand Canyon sucks!' ">
+      </section>
+      <section class="advantages">
+        <h2>Седона-небольшой городок в аризоне, заслуживающий большего!</h2>
+        <p>Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон</p>
+        <ul class="advantages-list">
+          <li class="advantages-item">
+            <h3>Настоящий городок</h3>
+            <p>Седона - не аттракцион для туристов, там течет своя жизнь</p>
+            <img src="images/index/Sedona-street.jpg" width="800" height="385" alt="Вид на город">
+          </li>
+          <li class="advantages-item">
+            <h3>Небольшая площадь</h3>
+            <p>Все достопримечательности находятся очень близко</p>
+          </li>
+          <li class="advantages-item">
+            <h3>Красивая дорога</h3>
+            <p>Ехать в Седону из Лас - Вегаса совсем не скучно!</p>
+          </li>
+          <li class="advantages-item">
+            <h3>Мало туристов</h3>
+            <p>Большинство едет в Гранд-Каньон и толпится там</p>
+          </li>
+          <li class="advantages-item">
+            <h3>Там есть мост дьявола</h3>
+            <p>Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
+            <img src="images/index/bridge-devil.jpg" width="800" height="385" alt="Вид на Мост Дьявола">
+          </li>
+        </ul>
+      </section>
+      <section class="servises">
+        <ul class="servises-list">
+          <h2>Приезжайте в Седону отдохнуть в комфорте и уюте!</h2>
+          <p>Опытный персонал и качественное обслуживание!</p>
+          <li class="servises-item">
+            <h3>жилье</h3>
+            <p>Рекомендуем пожить в настоящем мотеле, всё как в кино!</p>
+          </li>
+          <li class="servises-item">
+            <h3>еда</h3>
+            <p>Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!</p>
+          </li>
+          <li class="servises-item">
+            <h3>сувениры</h3>
+            <p>не только китайского, но и настоящего местного производства</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <section>
+        <h2>Подпишитесь на рассылку</h2>
+          <p>Только полезная информация и накого спама, честное бойскаутское!</p>
+          <form class="newsletter-form" action="https://echo.htmlacademy.ru/" method="post">
+            <input class="field"  placeholder="Ваш e-mail" type="email" name="email" required>
+            <button class="button newsletter-button" type="submit">
+              <span class="visually-hidden">Отправить</span>
+            </button>
+          </form>
+      </section>
+      <div class="footer-social">
+        <ul class="footer-social-list">
+          <li class="footer-social-item">
+            <a class="button" href="https://vk.com/htmlacademy">
+              <span class="visually-hidden">ВКонтакте</span>
+            </a>
+          </li>
+          <li class="footer-social-item">
+            <a class="button" href="https://t.me/htmlacademy">
+              <span class="visually-hidden">Телеграмм</span>
+            </a>
+          </li>
+          <li class="footer-social-item">
+            <a class="button" href="https://www.youtube.com/user/htmlacademyru">
+              <span class="visually-hidden">Ютуб</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+        <div class="footer-contacts">
+          <h2 class="visually-hidden">Номер телефона</h2>
+          <a class="footer-phone-link" href="tel:+78128121212">+7 (812) 812-12-12</a>
+        </div>
+        <div class="footer-logo">
+          <a class="footer-logo-link" href="https://htmlacademy.ru/intensive/htmlcss">
+            <img class="footer-logo-image" src="#" alt="Логотип HTML Академии">
+          </a>
+        </div>
+    </footer>
   </body>
 </html>
